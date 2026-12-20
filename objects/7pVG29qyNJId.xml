@@ -10,7 +10,7 @@
 
 * **Proveedor de correo electrónico y SMS:** el sistema le encarga el envío del pase QR cuando se da de alta a un socio y del enlace de recuperación de contraseña (RQG-019).
 * **Torno de acceso:** envía al sistema la lectura de la credencial del cliente y recibe la orden de permitir o denegar el paso (RQG-017).
-* **Datáfono:** recibe del sistema el importe de los cobros con tarjeta y le devuelve si el pago se ha aceptado o rechazado.
+* **Datáfono:** recibe del sistema el importe de los cobros con tarjeta y le devuelve si el pago se ha aceptado o rechazado (RQG-018).
 
 El sistema no consume ninguna pasarela de pago online ni servicios bancarios, ya que quedan fuera del alcance del proyecto.]]></markdownProperty>
     <traceProperty name="dependencies" category="dependencies" acceptedTargets="traceable-object" traceType=":Proteus-dependency"/>
